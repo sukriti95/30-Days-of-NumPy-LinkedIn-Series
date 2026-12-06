@@ -31,8 +31,8 @@ The objective is to strengthen my Python skills and understand how NumPy can be 
 
 - [x] Day 01 – Introduction to NumPy
 - [x] Day 02 – Creating NumPy Arrays
-- [ ] Day 03 – Array Dimensions and Shape
-- [ ] Day 04 – Array Data Types
+- [x] Day 03 – Array Dimensions and Shape
+- [x] Day 04 – Array Data Types
 - [ ] Day 05 – Array Indexing
 - [ ] Day 06 – Array Slicing
 - [ ] Day 07 – Reshaping Arrays
