@@ -37,10 +37,10 @@ The objective is to strengthen my Python skills and understand how NumPy can be 
 - [x] Day 06 – Array Slicing
 - [x] Day 07 – Reshaping Arrays
 - [x] Day 08 – Mathematical Operations in NumPy
-- [ ] Day 09 – Mathematical Operations in NumPy
-- [x] Day 10 – Mathematical Operations in NumPy
-- [x] Day 11 – Mathematical Operations in NumPy
-- [x] Day 12 – Mathematical Operations in NumPy
+- [X] Day 09 – Broadcasting in numpy array
+- [x] Day 10 – Element-wise Operations
+- [x] Day 11 – Concatenation – Combining Arrays
+- [x] Day 12 – Splitting Arrays
 - [] Day 13 – Mathematical Operations in NumPy
 - [] Day 14 – Mathematical Operations in NumPy
 - [] Day 15 – Mathematical Operations in NumPy
