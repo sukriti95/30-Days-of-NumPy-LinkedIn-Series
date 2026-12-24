@@ -37,9 +37,28 @@ The objective is to strengthen my Python skills and understand how NumPy can be 
 - [x] Day 06 – Array Slicing
 - [x] Day 07 – Reshaping Arrays
 - [x] Day 08 – Mathematical Operations in NumPy
+- [ ] Day 09 – Mathematical Operations in NumPy
+- [x] Day 10 – Mathematical Operations in NumPy
+- [x] Day 11 – Mathematical Operations in NumPy
+- [x] Day 12 – Mathematical Operations in NumPy
+- [] Day 13 – Mathematical Operations in NumPy
+- [] Day 14 – Mathematical Operations in NumPy
+- [] Day 15 – Mathematical Operations in NumPy
+- [] Day 16 – Mathematical Operations in NumPy
+- [] Day 17 – Mathematical Operations in NumPy
+- [] Day 18 – Mathematical Operations in NumPy
+- [] Day 19 – Mathematical Operations in NumPy
+- [] Day 20 – Mathematical Operations in NumPy
+- [] Day 21 – Mathematical Operations in NumPy
+- [] Day 22 – Mathematical Operations in NumPy
+- [] Day 23 – Mathematical Operations in NumPy
+- [ ] Day 24 – Mathematical Operations in NumPy
+- [] Day 25 – Mathematical Operations in NumPy
+- [] Day 26 – Mathematical Operations in NumPy
+- [] Day 27 – Mathematical Operations in NumPy
+- [] Day 28 – Mathematical Operations in NumPy
+- [] Day 30 – Mathematical Operations in NumPy
 
-
-More topics will be added as the series progresses.
 
 ## Tools and Technologies
 
